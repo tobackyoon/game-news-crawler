@@ -1,8 +1,8 @@
-# 🎮 게임 산업 브리핑 — 2026-12-03 05:20 KST
-> 29건 수집 · 검증 통과
+# 🎮 게임 산업 브리핑 — 2026-12-04 08:57 KST
+> 19건 수집 · 검증 통과
 
 ## 📊 소스별 건수
-Naavik: 10건 · PocketGamer.biz: 10건 · SensorTower: 9건
+PocketGamer.biz: 10건 · SensorTower: 9건
 
 ## 📰 기사 목록
 1. [모바일 게임 제치고 한국 앱 수익 1위에 오른 《챗GPT》… 구독 넘어 광고로 수익화 확대, 《트립닷컴》 광고비의 20% 차지](https://sensortower.com/ko/blog/chatgpt-surpasses-mobile-games-to-top-korea-app-revenue-rankings) —  · SensorTower
@@ -14,30 +14,20 @@ Naavik: 10건 · PocketGamer.biz: 10건 · SensorTower: 9건
 7. [[리포트 공유] 《2026년 한국 게임 시장 인사이트》](https://sensortower.com/ko/blog/state-of-gaming-in-korea-2026-report-KR) —  · SensorTower
 8. [2026년 한국 쇼핑 시장 트렌드: 《쿠팡》 이용자 규모 1위… 《네이버플러스 스토어》·분야별 전문 쇼핑 플랫폼 성장세 주목](https://sensortower.com/ko/blog/2026-korea-shopping-market-trends) —  · SensorTower
 9. [[리포트 공유] 《2026년 한국 디지털 광고 인사이트》](https://sensortower.com/ko/blog/state-of-digital-advertising-in-korea-2026-report-KR) —  · SensorTower
-10. [China’s Creature Collector Push](https://naavik.co/weekly-digest/chinas-creature-collector-push/) — Nov 29, 2026 · Naavik
-11. [What Went Wrong at Fortis Games?](https://naavik.co/weekly-digest/what-went-wrong-at-fortis-games/) — Nov 22, 2026 · Naavik
-12. [Discord’s Path to IPO Needs Game Developers](https://naavik.co/weekly-digest/discords-path-to-ipo-needs-game-developers/) — Nov 15, 2026 · Naavik
-13. [Hasbro’s New Playbook: More Magic, Fewer Big Bets](https://naavik.co/weekly-digest/hasbros-new-playbook-more-magic-fewer-big-bets/) — Nov 08, 2026 · Naavik
-14. [Bilibili: From Games to Mega-Platform](https://naavik.co/weekly-digest/bilibili-from-games-to-mega-platform/) — Nov 01, 2026 · Naavik
-15. [Skydance Has Everything It Needs Except Focus](https://naavik.co/weekly-digest/skydance-has-everything-it-needs-except-focus/) — Oct 25, 2026 · Naavik
-16. [Meta’s Role in Gaming Today: Muse, VR, and UA](https://naavik.co/weekly-digest/metas-role-in-gaming-today-muse-vr-and-ua/) — Oct 18, 2026 · Naavik
-17. [CD Projekt’s Best Days May Be Ahead](https://naavik.co/weekly-digest/cd-projekts-best-days-may-be-ahead/) — Oct 11, 2026 · Naavik
-18. [Unpacking China’s Out-of-Game Economy](https://naavik.co/weekly-digest/unpacking-chinas-out-of-game-economy/) — Oct 04, 2026 · Naavik
-19. [‘Tis the Season: Holiday Live-Ops in 2026](https://naavik.co/weekly-digest/tis-the-season-holiday-live-ops-in-2026/) — Sep 27, 2026 · Naavik
-20. [SciPlay names Matt Labbat CEO and executive vice president](https://www.pocketgamer.biz/sciplay-names-matt-labbat-executive-vice-president-and-ceo/) — December 2, 2026 · PocketGamer.biz
-21. [Roblox begins public beta for browser-based game access on Chrome](https://www.pocketgamer.biz/roblox-begins-public-beta-for-browser-based-game-access-on-chrome/) — December 2, 2026 · PocketGamer.biz
-22. [Street Fighter: Duel to end service in March 2027](https://www.pocketgamer.biz/street-fighter-duel-to-end-service-in-march-2027/) — December 2, 2026 · PocketGamer.biz
-23. [Helix opens ad network to mobile game publishers after three years at Voodoo](https://www.pocketgamer.biz/helix-opens-ad-network-to-mobile-game-publishers-after-three-years-at-voodoo/) — December 1, 2026 · PocketGamer.biz
-24. [The Sandbox Studio launches as AI-native multiplayer game creation platform](https://www.pocketgamer.biz/the-sandbox-studio-launches-as-ai-native-multiplayer-game-creation-platform/) — December 1, 2026 · PocketGamer.biz
-25. [Ad revenue and player spending decline at Huuuge Games but D2C reaches record high](https://www.pocketgamer.biz/ad-revenue-and-player-spending-decline-at-huuuge-games-but-d2c-reaches-record-high/) — December 1, 2026 · PocketGamer.biz
-26. [Fenris Creations cuts Reykjavík team and proposes London layoffs](https://www.pocketgamer.biz/fenris-creations-cuts-reykjavk-team-and-proposes-london-layoffs/) — December 1, 2026 · PocketGamer.biz
-27. [Google Play and Unity partner to train 500 African game developers via GameUp Academy](https://www.pocketgamer.biz/google-play-and-unity-partner-to-train-500-african-game-developers-via-gameup-academy/) — December 1, 2026 · PocketGamer.biz
-28. [Unreal drops Blueprints and why the games industry needs D2C estimates | Week in Mobile Games podcast](https://www.pocketgamer.biz/unreal-drops-blueprints-and-why-the-games-industry-needs-d2c-estimates-week-in-mobile-games-podcast/) — November 30, 2026 · PocketGamer.biz
-29. [Monster Hunter Outlanders makes $20m in first month](https://www.pocketgamer.biz/monster-hunter-outlanders-makes-20m-in-first-month/) — November 30, 2026 · PocketGamer.biz
+10. [Angry Birds expands to Fortnite, Roblox and more ahead of third movie](https://www.pocketgamer.biz/angry-birds-expands-to-fortnite-roblox-and-more-ahead-of-third-movie/) — December 3, 2026 · PocketGamer.biz
+11. [Candy Crush Saga crosses $15bn in lifetime in-app revenue](https://www.pocketgamer.biz/candy-crush-saga-crosses-15bn-in-lifetime-in-app-revenue/) — December 3, 2026 · PocketGamer.biz
+12. [Twitch CEO Dan Clancy to step down after nearly four years](https://www.pocketgamer.biz/twitch-ceo-dan-clancy-to-step-down-after-nearly-four-years/) — December 3, 2026 · PocketGamer.biz
+13. [Exel by Merak opens applications for fourth gaming accelerator cohort](https://www.pocketgamer.biz/exel-by-merak-opens-applications-for-fourth-gaming-accelerator-cohort/) — December 3, 2026 · PocketGamer.biz
+14. [Imagine Island launches first IP crossover with Angry Birds](https://www.pocketgamer.biz/imagine-island-launches-first-ip-crossover-with-angry-birds/) — December 2, 2026 · PocketGamer.biz
+15. [Meta extends in-app purchase value optimisation window to 28 days](https://www.pocketgamer.biz/meta-extends-in-app-purchase-value-optimisation-window-to-28-days/) — December 2, 2026 · PocketGamer.biz
+16. [SciPlay names Matt Labbat CEO and executive vice president](https://www.pocketgamer.biz/sciplay-names-matt-labbat-executive-vice-president-and-ceo/) — December 2, 2026 · PocketGamer.biz
+17. [Roblox begins public beta for browser-based game access on Chrome](https://www.pocketgamer.biz/roblox-begins-public-beta-for-browser-based-game-access-on-chrome/) — December 2, 2026 · PocketGamer.biz
+18. [Street Fighter: Duel to end service in March 2027](https://www.pocketgamer.biz/street-fighter-duel-to-end-service-in-march-2027/) — December 2, 2026 · PocketGamer.biz
+19. [Helix opens ad network to mobile game publishers after three years at Voodoo](https://www.pocketgamer.biz/helix-opens-ad-network-to-mobile-game-publishers-after-three-years-at-voodoo/) — December 1, 2026 · PocketGamer.biz
 
 ## 📈 Steam 동시 접속자
-- Counter-Strike 2 — 980,362명
-- Dota 2 — 677,144명
-- PUBG: BATTLEGROUNDS — 202,646명
-- Baldur's Gate 3 — 38,865명
-- Cyberpunk 2077 — 71,780명
+- Counter-Strike 2 — 522,613명
+- Dota 2 — 597,677명
+- PUBG: BATTLEGROUNDS — 88,138명
+- Baldur's Gate 3 — 29,139명
+- Cyberpunk 2077 — 55,809명
