@@ -1,4 +1,4 @@
-# 🎮 게임 산업 브리핑 — 2026-12-04 22:19 KST
+# 🎮 게임 산업 브리핑 — 2026-12-05 15:17 KST
 > 29건 수집 · 검증 통과
 
 ## 📊 소스별 건수
@@ -24,20 +24,20 @@ Naavik: 10건 · PocketGamer.biz: 10건 · SensorTower: 9건
 17. [CD Projekt’s Best Days May Be Ahead](https://naavik.co/weekly-digest/cd-projekts-best-days-may-be-ahead/) — Oct 11, 2026 · Naavik
 18. [Unpacking China’s Out-of-Game Economy](https://naavik.co/weekly-digest/unpacking-chinas-out-of-game-economy/) — Oct 04, 2026 · Naavik
 19. [‘Tis the Season: Holiday Live-Ops in 2026](https://naavik.co/weekly-digest/tis-the-season-holiday-live-ops-in-2026/) — Sep 27, 2026 · Naavik
-20. [Apple reveals winners of the 2026 App Store Awards](https://www.pocketgamer.biz/apple-reveals-winners-of-the-2026-app-store-awards/) — December 4, 2026 · PocketGamer.biz
-21. [Chris Evans and Scarlett Johansson reunite for new Monopoly Go! campaign](https://www.pocketgamer.biz/chris-evans-and-scarlett-johansson-reunite-for-new-monopoly-go-campaign/) — December 3, 2026 · PocketGamer.biz
-22. [Who is buying and investing (and who isn't) in games in 2026](https://www.pocketgamer.biz/who-is-buying-and-investing-and-who-isnt-in-games-in-2026/) — December 3, 2026 · PocketGamer.biz
-23. [Playtika to lay off 15% of employees](https://www.pocketgamer.biz/playtika-to-lay-off-15-of-employees/) — December 3, 2026 · PocketGamer.biz
-24. [Angry Birds expands to Fortnite, Roblox and more ahead of third movie](https://www.pocketgamer.biz/angry-birds-expands-to-fortnite-roblox-and-more-ahead-of-third-movie/) — December 3, 2026 · PocketGamer.biz
-25. [Candy Crush Saga crosses $15bn in lifetime in-app revenue](https://www.pocketgamer.biz/candy-crush-saga-crosses-15bn-in-lifetime-in-app-revenue/) — December 3, 2026 · PocketGamer.biz
-26. [Twitch CEO Dan Clancy to step down after nearly four years](https://www.pocketgamer.biz/twitch-ceo-dan-clancy-to-step-down-after-nearly-four-years/) — December 3, 2026 · PocketGamer.biz
-27. [Exel by Merak opens applications for fourth gaming accelerator cohort](https://www.pocketgamer.biz/exel-by-merak-opens-applications-for-fourth-gaming-accelerator-cohort/) — December 3, 2026 · PocketGamer.biz
-28. [Imagine Island launches first IP crossover with Angry Birds](https://www.pocketgamer.biz/imagine-island-launches-first-ip-crossover-with-angry-birds/) — December 2, 2026 · PocketGamer.biz
-29. [Meta extends in-app purchase value optimisation window to 28 days](https://www.pocketgamer.biz/meta-extends-in-app-purchase-value-optimisation-window-to-28-days/) — December 2, 2026 · PocketGamer.biz
+20. [Mobile strategy games see biggest player declines following GTA 6 launch](https://www.pocketgamer.biz/mobile-strategy-games-see-biggest-player-declines-following-gta-6-launch/) — December 4, 2026 · PocketGamer.biz
+21. [HoYoverse launches Petit Planet worldwide](https://www.pocketgamer.biz/hoyoverse-launches-petit-planet-worldwide/) — December 4, 2026 · PocketGamer.biz
+22. [Apple reveals winners of the 2026 App Store Awards](https://www.pocketgamer.biz/apple-reveals-winners-of-the-2026-app-store-awards/) — December 4, 2026 · PocketGamer.biz
+23. [Chris Evans and Scarlett Johansson reunite for new Monopoly Go! campaign](https://www.pocketgamer.biz/chris-evans-and-scarlett-johansson-reunite-for-new-monopoly-go-campaign/) — December 3, 2026 · PocketGamer.biz
+24. [Who is buying and investing (and who isn't) in games in 2026](https://www.pocketgamer.biz/who-is-buying-and-investing-and-who-isnt-in-games-in-2026/) — December 3, 2026 · PocketGamer.biz
+25. [Playtika to lay off 15% of employees](https://www.pocketgamer.biz/playtika-to-lay-off-15-of-employees/) — December 3, 2026 · PocketGamer.biz
+26. [Angry Birds expands to Fortnite, Roblox and more ahead of third movie](https://www.pocketgamer.biz/angry-birds-expands-to-fortnite-roblox-and-more-ahead-of-third-movie/) — December 3, 2026 · PocketGamer.biz
+27. [Candy Crush Saga crosses $15bn in lifetime in-app revenue](https://www.pocketgamer.biz/candy-crush-saga-crosses-15bn-in-lifetime-in-app-revenue/) — December 3, 2026 · PocketGamer.biz
+28. [Twitch CEO Dan Clancy to step down after nearly four years](https://www.pocketgamer.biz/twitch-ceo-dan-clancy-to-step-down-after-nearly-four-years/) — December 3, 2026 · PocketGamer.biz
+29. [Exel by Merak opens applications for fourth gaming accelerator cohort](https://www.pocketgamer.biz/exel-by-merak-opens-applications-for-fourth-gaming-accelerator-cohort/) — December 3, 2026 · PocketGamer.biz
 
 ## 📈 Steam 동시 접속자
-- Counter-Strike 2 — 1,106,032명
-- Dota 2 — 890,900명
-- PUBG: BATTLEGROUNDS — 754,832명
-- Baldur's Gate 3 — 30,147명
-- Cyberpunk 2077 — 67,374명
+- Counter-Strike 2 — 620,816명
+- Dota 2 — 549,008명
+- PUBG: BATTLEGROUNDS — 381,585명
+- Baldur's Gate 3 — 33,540명
+- Cyberpunk 2077 — 66,077명
