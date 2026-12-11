@@ -1,4 +1,4 @@
-# 🎮 게임 산업 브리핑 — 2026-12-10 22:15 KST
+# 🎮 게임 산업 브리핑 — 2026-12-11 22:53 KST
 > 29건 수집 · 검증 통과
 
 ## 📊 소스별 건수
@@ -24,20 +24,20 @@ Naavik: 10건 · PocketGamer.biz: 10건 · SensorTower: 9건
 17. [Meta’s Role in Gaming Today: Muse, VR, and UA](https://naavik.co/weekly-digest/metas-role-in-gaming-today-muse-vr-and-ua/) — Oct 18, 2026 · Naavik
 18. [CD Projekt’s Best Days May Be Ahead](https://naavik.co/weekly-digest/cd-projekts-best-days-may-be-ahead/) — Oct 11, 2026 · Naavik
 19. [Unpacking China’s Out-of-Game Economy](https://naavik.co/weekly-digest/unpacking-chinas-out-of-game-economy/) — Oct 04, 2026 · Naavik
-20. [MaliyoCon 2 kicks off in Lagos with AI and gaming focus](https://www.pocketgamer.biz/maliyocon-2-kicks-off-in-lagos-with-ai-and-gaming-focus/) — December 10, 2026 · PocketGamer.biz
-21. [Voting now open for the Pocket Gamer Awards 2027](https://www.pocketgamer.biz/voting-now-open-for-the-pocket-gamer-awards-2027/) — December 10, 2026 · PocketGamer.biz
-22. [Report: Saudi Arabia’s PIF may announce deal to merge EA and Savvy Games Group in coming weeks](https://www.pocketgamer.biz/report-saudi-arabias-pif-may-announce-deal-to-merge-ea-and-savvy-games-group-in-coming-weeks/) — December 9, 2026 · PocketGamer.biz
-23. [Tripo AI launches H3.5 model for high-poly game asset generation](https://www.pocketgamer.biz/tripo-ai-launches-h35-model-for-high-poly-game-asset-generation/) — December 9, 2026 · PocketGamer.biz
-24. [IGDA Foundation marks 20th anniversary with $30,000 fundraising campaign](https://www.pocketgamer.biz/igda-foundation-marks-20th-anniversary-with-30000-fundraising-campaign/) — December 9, 2026 · PocketGamer.biz
-25. [Survey: 21% of German games companies expect workforce to grow in 2027](https://www.pocketgamer.biz/survey-21-of-german-games-companies-expect-workforce-to-grow-in-2027/) — December 9, 2026 · PocketGamer.biz
-26. [MetaMob Studios raises $5.65m to build UGC gaming business in India](https://www.pocketgamer.biz/metamob-studios-raises-565m-to-build-ugc-gaming-business-in-india/) — December 9, 2026 · PocketGamer.biz
-27. [UK exempts video games from under-16s social media ban dated for May 26th, 2027](https://www.pocketgamer.biz/uk-exempts-video-games-from-under-16s-social-media-ban/) — December 8, 2026 · PocketGamer.biz
-28. [Playrix reportedly cutting staff from 4,500 to under 900](https://www.pocketgamer.biz/playrix-reportedly-cutting-staff-from-4500-to-under-900/) — December 8, 2026 · PocketGamer.biz
-29. [Infinity Nikki nears $70m in player spending in two years on mobile](https://www.pocketgamer.biz/infinity-nikki-nears-70m-in-player-spending-in-two-years-on-mobile/) — December 8, 2026 · PocketGamer.biz
+20. [Stillfront divests North American games in $30m sale to DECA Games](https://www.pocketgamer.biz/stillfront-divests-north-american-games-in-30m-sale-to-deca-games/) — December 10, 2026 · PocketGamer.biz
+21. [“You don't need to sell a game to everyone in the world. You just need to sell enough to be successful”](https://www.pocketgamer.biz/you-dont-need-to-sell-a-game-to-everyone-in-the-world-you-just-need-to-sell-enough-to-be-successful/) — December 10, 2026 · PocketGamer.biz
+22. [Playstudios signs distribution deal with ARB Interactive to bring over 50 games to Modo](https://www.pocketgamer.biz/playstudios-signs-distribution-deal-with-arb-interactive-to-bring-over-50-games-to-modo/) — December 10, 2026 · PocketGamer.biz
+23. [MaliyoCon 2 kicks off in Lagos with AI and gaming focus](https://www.pocketgamer.biz/maliyocon-2-kicks-off-in-lagos-with-ai-and-gaming-focus/) — December 10, 2026 · PocketGamer.biz
+24. [Voting now open for the Pocket Gamer Awards 2027](https://www.pocketgamer.biz/voting-now-open-for-the-pocket-gamer-awards-2027/) — December 10, 2026 · PocketGamer.biz
+25. [Report: Saudi Arabia’s PIF may announce deal to merge EA and Savvy Games Group in coming weeks](https://www.pocketgamer.biz/report-saudi-arabias-pif-may-announce-deal-to-merge-ea-and-savvy-games-group-in-coming-weeks/) — December 9, 2026 · PocketGamer.biz
+26. [Tripo AI launches H3.5 model for high-poly game asset generation](https://www.pocketgamer.biz/tripo-ai-launches-h35-model-for-high-poly-game-asset-generation/) — December 9, 2026 · PocketGamer.biz
+27. [IGDA Foundation marks 20th anniversary with $30,000 fundraising campaign](https://www.pocketgamer.biz/igda-foundation-marks-20th-anniversary-with-30000-fundraising-campaign/) — December 9, 2026 · PocketGamer.biz
+28. [Survey: 21% of German games companies expect workforce to grow in 2027](https://www.pocketgamer.biz/survey-21-of-german-games-companies-expect-workforce-to-grow-in-2027/) — December 9, 2026 · PocketGamer.biz
+29. [MetaMob Studios raises $5.65m to build UGC gaming business in India](https://www.pocketgamer.biz/metamob-studios-raises-565m-to-build-ugc-gaming-business-in-india/) — December 9, 2026 · PocketGamer.biz
 
 ## 📈 Steam 동시 접속자
-- Counter-Strike 2 — 1,047,853명
-- Dota 2 — 790,906명
-- PUBG: BATTLEGROUNDS — 824,483명
-- Baldur's Gate 3 — 28,147명
-- Cyberpunk 2077 — 57,449명
+- Counter-Strike 2 — 1,064,981명
+- Dota 2 — 791,982명
+- PUBG: BATTLEGROUNDS — 858,229명
+- Baldur's Gate 3 — 30,688명
+- Cyberpunk 2077 — 63,844명
