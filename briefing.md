@@ -1,4 +1,4 @@
-# 🎮 게임 산업 브리핑 — 2026-12-13 20:54 KST
+# 🎮 게임 산업 브리핑 — 2026-12-14 21:42 KST
 > 29건 수집 · 검증 통과
 
 ## 📊 소스별 건수
@@ -24,20 +24,20 @@ Naavik: 10건 · PocketGamer.biz: 10건 · SensorTower: 9건
 17. [Meta’s Role in Gaming Today: Muse, VR, and UA](https://naavik.co/weekly-digest/metas-role-in-gaming-today-muse-vr-and-ua/) — Oct 18, 2026 · Naavik
 18. [CD Projekt’s Best Days May Be Ahead](https://naavik.co/weekly-digest/cd-projekts-best-days-may-be-ahead/) — Oct 11, 2026 · Naavik
 19. [Unpacking China’s Out-of-Game Economy](https://naavik.co/weekly-digest/unpacking-chinas-out-of-game-economy/) — Oct 04, 2026 · Naavik
-20. [Tencent invests another €448 million into Assassin's Creed maker Ubisoft](https://www.pocketgamer.biz/tencent-invests-another-448-million-into-assassins-creed-maker-ubisoft/) — December 11, 2026 · PocketGamer.biz
-21. [Investors tell African studios to prove retention and discovery before pitching](https://www.pocketgamer.biz/investors-tell-african-studios-to-prove-retention-and-discovery-before-pitching/) — December 11, 2026 · PocketGamer.biz
-22. [Small studios in undercapitalised regions will win with AI, says Firstpoint VC's Mike Fischer](https://www.pocketgamer.biz/small-studios-in-undercapitalised-regions-will-win-with-ai-says-firstpoint-vcs-mike-fischer/) — December 11, 2026 · PocketGamer.biz
-23. [LightSpeed Studios launches AI-powered game creation platform Kubee](https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/) — December 10, 2026 · PocketGamer.biz
-24. [Stillfront divests North American games in $30m sale to DECA Games](https://www.pocketgamer.biz/stillfront-divests-north-american-games-in-30m-sale-to-deca-games/) — December 10, 2026 · PocketGamer.biz
-25. [“You don't need to sell a game to everyone in the world. You just need to sell enough to be successful”](https://www.pocketgamer.biz/you-dont-need-to-sell-a-game-to-everyone-in-the-world-you-just-need-to-sell-enough-to-be-successful/) — December 10, 2026 · PocketGamer.biz
-26. [Playstudios signs distribution deal with ARB Interactive to bring over 50 games to Modo](https://www.pocketgamer.biz/playstudios-signs-distribution-deal-with-arb-interactive-to-bring-over-50-games-to-modo/) — December 10, 2026 · PocketGamer.biz
-27. [MaliyoCon 2 kicks off in Lagos with AI and gaming focus](https://www.pocketgamer.biz/maliyocon-2-kicks-off-in-lagos-with-ai-and-gaming-focus/) — December 10, 2026 · PocketGamer.biz
-28. [Voting now open for the Pocket Gamer Awards 2027](https://www.pocketgamer.biz/voting-now-open-for-the-pocket-gamer-awards-2027/) — December 10, 2026 · PocketGamer.biz
-29. [Report: Saudi Arabia’s PIF may announce deal to merge EA and Savvy Games Group in coming weeks](https://www.pocketgamer.biz/report-saudi-arabias-pif-may-announce-deal-to-merge-ea-and-savvy-games-group-in-coming-weeks/) — December 9, 2026 · PocketGamer.biz
+20. [AI-powered games platform Astrocade raises $60m](https://www.pocketgamer.biz/ai-powered-games-platform-astrocade-raises-60m/) — December 11, 2026 · PocketGamer.biz
+21. [Tencent invests another €448 million into Assassin's Creed maker Ubisoft](https://www.pocketgamer.biz/tencent-invests-another-448-million-into-assassins-creed-maker-ubisoft/) — December 11, 2026 · PocketGamer.biz
+22. [Investors tell African studios to prove retention and discovery before pitching](https://www.pocketgamer.biz/investors-tell-african-studios-to-prove-retention-and-discovery-before-pitching/) — December 11, 2026 · PocketGamer.biz
+23. [Small studios in undercapitalised regions will win with AI, says Firstpoint VC's Mike Fischer](https://www.pocketgamer.biz/small-studios-in-undercapitalised-regions-will-win-with-ai-says-firstpoint-vcs-mike-fischer/) — December 11, 2026 · PocketGamer.biz
+24. [LightSpeed Studios launches AI-powered game creation platform Kubee](https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/) — December 10, 2026 · PocketGamer.biz
+25. [Stillfront divests North American games in $30m sale to DECA Games](https://www.pocketgamer.biz/stillfront-divests-north-american-games-in-30m-sale-to-deca-games/) — December 10, 2026 · PocketGamer.biz
+26. [“You don't need to sell a game to everyone in the world. You just need to sell enough to be successful”](https://www.pocketgamer.biz/you-dont-need-to-sell-a-game-to-everyone-in-the-world-you-just-need-to-sell-enough-to-be-successful/) — December 10, 2026 · PocketGamer.biz
+27. [Playstudios signs distribution deal with ARB Interactive to bring over 50 games to Modo](https://www.pocketgamer.biz/playstudios-signs-distribution-deal-with-arb-interactive-to-bring-over-50-games-to-modo/) — December 10, 2026 · PocketGamer.biz
+28. [MaliyoCon 2 kicks off in Lagos with AI and gaming focus](https://www.pocketgamer.biz/maliyocon-2-kicks-off-in-lagos-with-ai-and-gaming-focus/) — December 10, 2026 · PocketGamer.biz
+29. [Voting now open for the Pocket Gamer Awards 2027](https://www.pocketgamer.biz/voting-now-open-for-the-pocket-gamer-awards-2027/) — December 10, 2026 · PocketGamer.biz
 
 ## 📈 Steam 동시 접속자
-- Counter-Strike 2 — 1,021,735명
-- Dota 2 — 824,991명
-- PUBG: BATTLEGROUNDS — 653,125명
-- Baldur's Gate 3 — 35,250명
-- Cyberpunk 2077 — 67,465명
+- Counter-Strike 2 — 1,006,751명
+- Dota 2 — 711,266명
+- PUBG: BATTLEGROUNDS — 751,975명
+- Baldur's Gate 3 — 26,321명
+- Cyberpunk 2077 — 48,491명
