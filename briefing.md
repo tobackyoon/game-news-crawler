@@ -1,4 +1,4 @@
-# 🎮 게임 산업 브리핑 — 2026-12-16 03:33 KST
+# 🎮 게임 산업 브리핑 — 2026-12-17 13:49 KST
 > 29건 수집 · 검증 통과
 
 ## 📊 소스별 건수
@@ -24,20 +24,20 @@ Naavik: 10건 · PocketGamer.biz: 10건 · SensorTower: 9건
 17. [Meta’s Role in Gaming Today: Muse, VR, and UA](https://naavik.co/weekly-digest/metas-role-in-gaming-today-muse-vr-and-ua/) — Oct 18, 2026 · Naavik
 18. [CD Projekt’s Best Days May Be Ahead](https://naavik.co/weekly-digest/cd-projekts-best-days-may-be-ahead/) — Oct 11, 2026 · Naavik
 19. [Unpacking China’s Out-of-Game Economy](https://naavik.co/weekly-digest/unpacking-chinas-out-of-game-economy/) — Oct 04, 2026 · Naavik
-20. [Roblox's AI agent now reviews over 30,000 code changes a week](https://www.pocketgamer.biz/robloxs-ai-agent-now-reviews-over-30000-code-changes-a-week/) — December 15, 2026 · PocketGamer.biz
-21. [France lowers video game tax credit threshold and adds live ops support, subject to EU approval](https://www.pocketgamer.biz/france-lowers-video-game-tax-credit-threshold-and-adds-live-ops-support/) — December 15, 2026 · PocketGamer.biz
-22. [Roblox begins rolling out pre-roll video ads on mobile](https://www.pocketgamer.biz/roblox-begins-rolling-out-pre-roll-video-ads-on-mobile/) — December 15, 2026 · PocketGamer.biz
-23. [Futura Digital launches legal platform to help game studios tackle infringements](https://www.pocketgamer.biz/futura-digital-launches-legal-platform-to-help-game-studios-tackle-infringements/) — December 15, 2026 · PocketGamer.biz
-24. [ESA calls for federal tax credit for US game development](https://www.pocketgamer.biz/esa-calls-for-federal-tax-credit-for-us-game-development/) — December 14, 2026 · PocketGamer.biz
-25. [Women-Led Games launches grants of up to $20,000 for women-led studios](https://www.pocketgamer.biz/women-led-games-launches-grants-of-up-to-20000-for-women-led-studios/) — December 14, 2026 · PocketGamer.biz
-26. [Cygames to migrate five games to AWS after Umamusume: Pretty Derby and others enter emergency maintenance](https://www.pocketgamer.biz/cygames-to-migrate-five-games-to-aws-after-server-security-breaches/) — December 14, 2026 · PocketGamer.biz
-27. [Kakao Games acquires 39.56% stake in Me2on for $74m](https://www.pocketgamer.biz/kakao-games-acquires-3956-stake-in-me2on-for-68m/) — December 14, 2026 · PocketGamer.biz
-28. [The games industry's failure to engage with the EU's Digital Fairness Act | Week in Mobile Games podcast](https://www.pocketgamer.biz/week-in-mobile-games-podcast-114/) — December 12, 2026 · PocketGamer.biz
-29. [Coin Master developer Moon Active to lay off 200 staff](https://www.pocketgamer.biz/coin-master-developer-moon-active-to-lay-off-200-staff/) — December 11, 2026 · PocketGamer.biz
+20. [Stay developer Windup Minds to close](https://www.pocketgamer.biz/stay-developer-windup-minds-to-close/) — December 16, 2026 · PocketGamer.biz
+21. [Ubisoft appoints Roger Collum as general manager of Creative House 4](https://www.pocketgamer.biz/ubisoft-appoints-roger-collum-as-general-manager-of-creative-house-4/) — December 16, 2026 · PocketGamer.biz
+22. [Sensor Tower: Roblox, Gossip Harbor and Monopoly Go top November grossing charts](https://www.pocketgamer.biz/sensor-tower-roblox-gossip-harbor-and-monopoly-go-top-november-grossing-charts/) — December 15, 2026 · PocketGamer.biz
+23. [Coda partners with Roblox to expand localised Robux purchases across Southeast Asia](https://www.pocketgamer.biz/coda-partners-with-roblox-to-expand-localised-robux-purchases-across-southeast-asia/) — December 15, 2026 · PocketGamer.biz
+24. [Roblox's AI agent now reviews over 30,000 code changes a week](https://www.pocketgamer.biz/robloxs-ai-agent-now-reviews-over-30000-code-changes-a-week/) — December 15, 2026 · PocketGamer.biz
+25. [France lowers video game tax credit threshold and adds live ops support, subject to EU approval](https://www.pocketgamer.biz/france-lowers-video-game-tax-credit-threshold-and-adds-live-ops-support/) — December 15, 2026 · PocketGamer.biz
+26. [Roblox begins rolling out pre-roll video ads on mobile](https://www.pocketgamer.biz/roblox-begins-rolling-out-pre-roll-video-ads-on-mobile/) — December 15, 2026 · PocketGamer.biz
+27. [Futura Digital launches legal platform to help game studios tackle infringements](https://www.pocketgamer.biz/futura-digital-launches-legal-platform-to-help-game-studios-tackle-infringements/) — December 15, 2026 · PocketGamer.biz
+28. [ESA calls for federal tax credit for US game development](https://www.pocketgamer.biz/esa-calls-for-federal-tax-credit-for-us-game-development/) — December 14, 2026 · PocketGamer.biz
+29. [Women-Led Games launches grants of up to $20,000 for women-led studios](https://www.pocketgamer.biz/women-led-games-launches-grants-of-up-to-20000-for-women-led-studios/) — December 14, 2026 · PocketGamer.biz
 
 ## 📈 Steam 동시 접속자
-- Counter-Strike 2 — 1,063,760명
-- Dota 2 — 759,334명
-- PUBG: BATTLEGROUNDS — 248,979명
-- Baldur's Gate 3 — 32,853명
-- Cyberpunk 2077 — 50,758명
+- Counter-Strike 2 — 420,637명
+- Dota 2 — 349,411명
+- PUBG: BATTLEGROUNDS — 210,651명
+- Baldur's Gate 3 — 27,585명
+- Cyberpunk 2077 — 35,774명
