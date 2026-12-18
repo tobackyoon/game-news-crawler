@@ -1,4 +1,4 @@
-# 🎮 게임 산업 브리핑 — 2026-12-17 13:49 KST
+# 🎮 게임 산업 브리핑 — 2026-12-18 13:08 KST
 > 29건 수집 · 검증 통과
 
 ## 📊 소스별 건수
@@ -24,20 +24,20 @@ Naavik: 10건 · PocketGamer.biz: 10건 · SensorTower: 9건
 17. [Meta’s Role in Gaming Today: Muse, VR, and UA](https://naavik.co/weekly-digest/metas-role-in-gaming-today-muse-vr-and-ua/) — Oct 18, 2026 · Naavik
 18. [CD Projekt’s Best Days May Be Ahead](https://naavik.co/weekly-digest/cd-projekts-best-days-may-be-ahead/) — Oct 11, 2026 · Naavik
 19. [Unpacking China’s Out-of-Game Economy](https://naavik.co/weekly-digest/unpacking-chinas-out-of-game-economy/) — Oct 04, 2026 · Naavik
-20. [Stay developer Windup Minds to close](https://www.pocketgamer.biz/stay-developer-windup-minds-to-close/) — December 16, 2026 · PocketGamer.biz
-21. [Ubisoft appoints Roger Collum as general manager of Creative House 4](https://www.pocketgamer.biz/ubisoft-appoints-roger-collum-as-general-manager-of-creative-house-4/) — December 16, 2026 · PocketGamer.biz
-22. [Sensor Tower: Roblox, Gossip Harbor and Monopoly Go top November grossing charts](https://www.pocketgamer.biz/sensor-tower-roblox-gossip-harbor-and-monopoly-go-top-november-grossing-charts/) — December 15, 2026 · PocketGamer.biz
-23. [Coda partners with Roblox to expand localised Robux purchases across Southeast Asia](https://www.pocketgamer.biz/coda-partners-with-roblox-to-expand-localised-robux-purchases-across-southeast-asia/) — December 15, 2026 · PocketGamer.biz
-24. [Roblox's AI agent now reviews over 30,000 code changes a week](https://www.pocketgamer.biz/robloxs-ai-agent-now-reviews-over-30000-code-changes-a-week/) — December 15, 2026 · PocketGamer.biz
-25. [France lowers video game tax credit threshold and adds live ops support, subject to EU approval](https://www.pocketgamer.biz/france-lowers-video-game-tax-credit-threshold-and-adds-live-ops-support/) — December 15, 2026 · PocketGamer.biz
-26. [Roblox begins rolling out pre-roll video ads on mobile](https://www.pocketgamer.biz/roblox-begins-rolling-out-pre-roll-video-ads-on-mobile/) — December 15, 2026 · PocketGamer.biz
-27. [Futura Digital launches legal platform to help game studios tackle infringements](https://www.pocketgamer.biz/futura-digital-launches-legal-platform-to-help-game-studios-tackle-infringements/) — December 15, 2026 · PocketGamer.biz
-28. [ESA calls for federal tax credit for US game development](https://www.pocketgamer.biz/esa-calls-for-federal-tax-credit-for-us-game-development/) — December 14, 2026 · PocketGamer.biz
-29. [Women-Led Games launches grants of up to $20,000 for women-led studios](https://www.pocketgamer.biz/women-led-games-launches-grants-of-up-to-20000-for-women-led-studios/) — December 14, 2026 · PocketGamer.biz
+20. [EU opens door to faster state aid for games studios](https://www.pocketgamer.biz/eu-opens-door-to-faster-state-aid-for-game-studios/) — December 17, 2026 · PocketGamer.biz
+21. [Esports Foundation pens Roblox deal to bring Rivals to the Esports Nations Cup](https://www.pocketgamer.biz/esports-foundation-pen-roblox-deal-to-bring-rivals-to-the-esports-nations-cup/) — December 17, 2026 · PocketGamer.biz
+22. [AppLovin makes $1.5bn offer to acquire Criteo](https://www.pocketgamer.biz/applovin-makes-15bn-offer-to-acquire-criteo/) — December 17, 2026 · PocketGamer.biz
+23. [Clash Royale is rewarding players for reporting AI bot cheaters](https://www.pocketgamer.biz/clash-royale-is-rewarding-players-for-reporting-ai-bot-cheaters/) — December 17, 2026 · PocketGamer.biz
+24. [PIF launches Savvy Entertainment with EA's Andrew Wilson as CEO](https://www.pocketgamer.biz/pif-launches-savvy-entertainment-with-eas-andrew-wilson-as-ceo/) — December 16, 2026 · PocketGamer.biz
+25. [nWay to close after 15 years as Power Rangers games shut down](https://www.pocketgamer.biz/nway-to-close-after-15-years-as-power-rangers-games-shut-down/) — December 16, 2026 · PocketGamer.biz
+26. [Gamefam Report: 64% of Roblox brand activations came from returning brands](https://www.pocketgamer.biz/gamefam-report-64-of-roblox-brand-activations-came-from-returning-brands/) — December 16, 2026 · PocketGamer.biz
+27. [Stay developer Windup Minds to close](https://www.pocketgamer.biz/stay-developer-windup-minds-to-close/) — December 16, 2026 · PocketGamer.biz
+28. [Ubisoft appoints Roger Collum as general manager of Creative House 4](https://www.pocketgamer.biz/ubisoft-appoints-roger-collum-as-general-manager-of-creative-house-4/) — December 16, 2026 · PocketGamer.biz
+29. [Sensor Tower: Roblox, Gossip Harbor and Monopoly Go top November grossing charts](https://www.pocketgamer.biz/sensor-tower-roblox-gossip-harbor-and-monopoly-go-top-november-grossing-charts/) — December 15, 2026 · PocketGamer.biz
 
 ## 📈 Steam 동시 접속자
-- Counter-Strike 2 — 420,637명
-- Dota 2 — 349,411명
-- PUBG: BATTLEGROUNDS — 210,651명
-- Baldur's Gate 3 — 27,585명
-- Cyberpunk 2077 — 35,774명
+- Counter-Strike 2 — 472,928명
+- Dota 2 — 362,702명
+- PUBG: BATTLEGROUNDS — 173,639명
+- Baldur's Gate 3 — 30,241명
+- Cyberpunk 2077 — 36,824명
