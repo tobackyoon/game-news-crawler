@@ -1,4 +1,4 @@
-# 🎮 게임 산업 브리핑 — 2026-12-19 13:01 KST
+# 🎮 게임 산업 브리핑 — 2026-12-20 12:50 KST
 > 29건 수집 · 검증 통과
 
 ## 📊 소스별 건수
@@ -24,20 +24,20 @@ Naavik: 10건 · PocketGamer.biz: 10건 · SensorTower: 9건
 17. [Meta’s Role in Gaming Today: Muse, VR, and UA](https://naavik.co/weekly-digest/metas-role-in-gaming-today-muse-vr-and-ua/) — Oct 18, 2026 · Naavik
 18. [CD Projekt’s Best Days May Be Ahead](https://naavik.co/weekly-digest/cd-projekts-best-days-may-be-ahead/) — Oct 11, 2026 · Naavik
 19. [Unpacking China’s Out-of-Game Economy](https://naavik.co/weekly-digest/unpacking-chinas-out-of-game-economy/) — Oct 04, 2026 · Naavik
-20. [Meet the winners of the HUAWEI AppGallery Editors’ Choice Awards 2026](https://www.pocketgamer.biz/meet-the-winners-of-the-huawei-appgallery-editors-choice-awards-2026/) — December 18, 2026 · PocketGamer.biz
-21. [GameMaker lays off staff as it changes its business model](https://www.pocketgamer.biz/gamemaker-lays-off-staff-as-it-changes-its-business-model/) — December 18, 2026 · PocketGamer.biz
-22. [Mattel Game Studios East appoints Devin Nambiar as general manager](https://www.pocketgamer.biz/mattel-game-studios-east-appoints-devin-nambiar-as-general-manager/) — December 18, 2026 · PocketGamer.biz
-23. [Roblox partners with VideoAmp to measure reach of video ads](https://www.pocketgamer.biz/roblox-partners-with-videoamp-to-measure-reach-of-video-ads/) — December 17, 2026 · PocketGamer.biz
-24. [EU opens door to faster state aid for games studios](https://www.pocketgamer.biz/eu-opens-door-to-faster-state-aid-for-game-studios/) — December 17, 2026 · PocketGamer.biz
-25. [Esports Foundation pens Roblox deal to bring Rivals to the Esports Nations Cup](https://www.pocketgamer.biz/esports-foundation-pen-roblox-deal-to-bring-rivals-to-the-esports-nations-cup/) — December 17, 2026 · PocketGamer.biz
-26. [AppLovin makes $1.5bn offer to acquire Criteo](https://www.pocketgamer.biz/applovin-makes-15bn-offer-to-acquire-criteo/) — December 17, 2026 · PocketGamer.biz
-27. [Clash Royale is rewarding players for reporting AI bot cheaters](https://www.pocketgamer.biz/clash-royale-is-rewarding-players-for-reporting-ai-bot-cheaters/) — December 17, 2026 · PocketGamer.biz
-28. [PIF launches Savvy Entertainment with EA's Andrew Wilson as CEO](https://www.pocketgamer.biz/pif-launches-savvy-entertainment-with-eas-andrew-wilson-as-ceo/) — December 16, 2026 · PocketGamer.biz
-29. [nWay to close after 15 years as Power Rangers games shut down](https://www.pocketgamer.biz/nway-to-close-after-15-years-as-power-rangers-games-shut-down/) — December 16, 2026 · PocketGamer.biz
+20. [Netflix tests instantly playable mini-games on Android](https://www.pocketgamer.biz/netflix-tests-instantly-playable-mini-games-on-android/) — December 18, 2026 · PocketGamer.biz
+21. [Meet the winners of the HUAWEI AppGallery Editors’ Choice Awards 2026](https://www.pocketgamer.biz/meet-the-winners-of-the-huawei-appgallery-editors-choice-awards-2026/) — December 18, 2026 · PocketGamer.biz
+22. [GameMaker lays off staff as it changes its business model](https://www.pocketgamer.biz/gamemaker-lays-off-staff-as-it-changes-its-business-model/) — December 18, 2026 · PocketGamer.biz
+23. [Mattel Game Studios East appoints Devin Nambiar as general manager](https://www.pocketgamer.biz/mattel-game-studios-east-appoints-devin-nambiar-as-general-manager/) — December 18, 2026 · PocketGamer.biz
+24. [Roblox partners with VideoAmp to measure reach of video ads](https://www.pocketgamer.biz/roblox-partners-with-videoamp-to-measure-reach-of-video-ads/) — December 17, 2026 · PocketGamer.biz
+25. [EU opens door to faster state aid for games studios](https://www.pocketgamer.biz/eu-opens-door-to-faster-state-aid-for-game-studios/) — December 17, 2026 · PocketGamer.biz
+26. [Esports Foundation pens Roblox deal to bring Rivals to the Esports Nations Cup](https://www.pocketgamer.biz/esports-foundation-pen-roblox-deal-to-bring-rivals-to-the-esports-nations-cup/) — December 17, 2026 · PocketGamer.biz
+27. [AppLovin makes $1.5bn offer to acquire Criteo](https://www.pocketgamer.biz/applovin-makes-15bn-offer-to-acquire-criteo/) — December 17, 2026 · PocketGamer.biz
+28. [Clash Royale is rewarding players for reporting AI bot cheaters](https://www.pocketgamer.biz/clash-royale-is-rewarding-players-for-reporting-ai-bot-cheaters/) — December 17, 2026 · PocketGamer.biz
+29. [PIF launches Savvy Entertainment with EA's Andrew Wilson as CEO](https://www.pocketgamer.biz/pif-launches-savvy-entertainment-with-eas-andrew-wilson-as-ceo/) — December 16, 2026 · PocketGamer.biz
 
 ## 📈 Steam 동시 접속자
-- Counter-Strike 2 — 521,817명
-- Dota 2 — 405,053명
-- PUBG: BATTLEGROUNDS — 201,611명
-- Baldur's Gate 3 — 36,500명
-- Cyberpunk 2077 — 44,549명
+- Counter-Strike 2 — 532,535명
+- Dota 2 — 405,879명
+- PUBG: BATTLEGROUNDS — 202,316명
+- Baldur's Gate 3 — 40,616명
+- Cyberpunk 2077 — 48,445명
