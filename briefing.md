@@ -1,8 +1,8 @@
-# 🎮 게임 산업 브리핑 — 2026-12-20 12:50 KST
-> 29건 수집 · 검증 통과
+# 🎮 게임 산업 브리핑 — 2026-12-22 14:43 KST
+> 19건 수집 · 검증 통과
 
 ## 📊 소스별 건수
-Naavik: 10건 · PocketGamer.biz: 10건 · SensorTower: 9건
+PocketGamer.biz: 10건 · SensorTower: 9건
 
 ## 📰 기사 목록
 1. [《승리의 여신: 니케》, 전 세계 누적 매출 15억 달러 돌파… 한국 오리지널 IP 기반 서브컬처 게임 최초](https://sensortower.com/ko/blog/goddess-of-victory-nikke-1-5-billion-lifetime-revenue) —  · SensorTower
@@ -14,30 +14,20 @@ Naavik: 10건 · PocketGamer.biz: 10건 · SensorTower: 9건
 7. [리워드 앱의 가파른 성장세… 《프리캐시》·《칩스》·《캐시모어》, 한국 쇼핑 앱 다운로드 성장 TOP 5 진입](https://sensortower.com/ko/blog/reward-apps-see-surging-growth) —  · SensorTower
 8. [《도깨비의세계》, 올해 신규 MMORPG 중 다운로드 1위… 출시 30일 매출 3천만 달러 돌파](https://sensortower.com/ko/blog/the-world-of-goblins-leads-2026-new-mmorpgs-in-downloads) —  · SensorTower
 9. [2026년 10월 전 세계 모바일 게임 매출 및 다운로드 순위 TOP 10](https://sensortower.com/ko/blog/top-10-worldwide-mobile-games-by-revenue-and-downloads-in-october-2026-KR) —  · SensorTower
-10. [GTA VI and Take-Two’s Post-Launch Future](https://naavik.co/weekly-digest/gta-vi-and-take-twos-post-launch-future/) — Dec 06, 2026 · Naavik
-11. [China’s Creature Collector Push](https://naavik.co/weekly-digest/chinas-creature-collector-push/) — Nov 29, 2026 · Naavik
-12. [What Went Wrong at Fortis Games?](https://naavik.co/weekly-digest/what-went-wrong-at-fortis-games/) — Nov 22, 2026 · Naavik
-13. [Discord’s Path to IPO Needs Game Developers](https://naavik.co/weekly-digest/discords-path-to-ipo-needs-game-developers/) — Nov 15, 2026 · Naavik
-14. [Hasbro’s New Playbook: More Magic, Fewer Big Bets](https://naavik.co/weekly-digest/hasbros-new-playbook-more-magic-fewer-big-bets/) — Nov 08, 2026 · Naavik
-15. [Bilibili: From Games to Mega-Platform](https://naavik.co/weekly-digest/bilibili-from-games-to-mega-platform/) — Nov 01, 2026 · Naavik
-16. [Skydance Has Everything It Needs Except Focus](https://naavik.co/weekly-digest/skydance-has-everything-it-needs-except-focus/) — Oct 25, 2026 · Naavik
-17. [Meta’s Role in Gaming Today: Muse, VR, and UA](https://naavik.co/weekly-digest/metas-role-in-gaming-today-muse-vr-and-ua/) — Oct 18, 2026 · Naavik
-18. [CD Projekt’s Best Days May Be Ahead](https://naavik.co/weekly-digest/cd-projekts-best-days-may-be-ahead/) — Oct 11, 2026 · Naavik
-19. [Unpacking China’s Out-of-Game Economy](https://naavik.co/weekly-digest/unpacking-chinas-out-of-game-economy/) — Oct 04, 2026 · Naavik
-20. [Netflix tests instantly playable mini-games on Android](https://www.pocketgamer.biz/netflix-tests-instantly-playable-mini-games-on-android/) — December 18, 2026 · PocketGamer.biz
-21. [Meet the winners of the HUAWEI AppGallery Editors’ Choice Awards 2026](https://www.pocketgamer.biz/meet-the-winners-of-the-huawei-appgallery-editors-choice-awards-2026/) — December 18, 2026 · PocketGamer.biz
-22. [GameMaker lays off staff as it changes its business model](https://www.pocketgamer.biz/gamemaker-lays-off-staff-as-it-changes-its-business-model/) — December 18, 2026 · PocketGamer.biz
-23. [Mattel Game Studios East appoints Devin Nambiar as general manager](https://www.pocketgamer.biz/mattel-game-studios-east-appoints-devin-nambiar-as-general-manager/) — December 18, 2026 · PocketGamer.biz
-24. [Roblox partners with VideoAmp to measure reach of video ads](https://www.pocketgamer.biz/roblox-partners-with-videoamp-to-measure-reach-of-video-ads/) — December 17, 2026 · PocketGamer.biz
-25. [EU opens door to faster state aid for games studios](https://www.pocketgamer.biz/eu-opens-door-to-faster-state-aid-for-game-studios/) — December 17, 2026 · PocketGamer.biz
-26. [Esports Foundation pens Roblox deal to bring Rivals to the Esports Nations Cup](https://www.pocketgamer.biz/esports-foundation-pen-roblox-deal-to-bring-rivals-to-the-esports-nations-cup/) — December 17, 2026 · PocketGamer.biz
-27. [AppLovin makes $1.5bn offer to acquire Criteo](https://www.pocketgamer.biz/applovin-makes-15bn-offer-to-acquire-criteo/) — December 17, 2026 · PocketGamer.biz
-28. [Clash Royale is rewarding players for reporting AI bot cheaters](https://www.pocketgamer.biz/clash-royale-is-rewarding-players-for-reporting-ai-bot-cheaters/) — December 17, 2026 · PocketGamer.biz
-29. [PIF launches Savvy Entertainment with EA's Andrew Wilson as CEO](https://www.pocketgamer.biz/pif-launches-savvy-entertainment-with-eas-andrew-wilson-as-ceo/) — December 16, 2026 · PocketGamer.biz
+10. [Xbox partners with Skydance for Halo movie and Warcraft TV series](https://www.pocketgamer.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series/) — December 21, 2026 · PocketGamer.biz
+11. [Irish Game Makers Association elects Denman Rooke and Lorna McFall to its board](https://www.pocketgamer.biz/imirt-elects-denman-rooke-and-lorna-mcfall-to-its-board/) — December 21, 2026 · PocketGamer.biz
+12. [Roblox acquires Customuse and Flowstate to expand AI capabilities](https://www.pocketgamer.biz/roblox-acquires-customuse-and-flowstate-to-expand-ai-capabilities/) — December 21, 2026 · PocketGamer.biz
+13. [Voting ends soon for the Pocket Gamer Awards 2027](https://www.pocketgamer.biz/voting-ends-soon-for-the-pocket-gamer-awards-2027/) — December 21, 2026 · PocketGamer.biz
+14. [The top mobile games industry trends of the year | Week in Mobile Games podcast](https://www.pocketgamer.biz/the-top-mobile-games-industry-trends-of-the-year-week-in-mobile-games-podcast/) — December 19, 2026 · PocketGamer.biz
+15. [Epic Games accuses Apple of withholding hundreds of App Store documents](https://www.pocketgamer.biz/epic-games-accuses-apple-of-withholding-hundreds-of-app-store-documents/) — December 18, 2026 · PocketGamer.biz
+16. [Netflix tests instantly playable mini-games on Android](https://www.pocketgamer.biz/netflix-tests-instantly-playable-mini-games-on-android/) — December 18, 2026 · PocketGamer.biz
+17. [Meet the winners of the HUAWEI AppGallery Editors’ Choice Awards 2026](https://www.pocketgamer.biz/meet-the-winners-of-the-huawei-appgallery-editors-choice-awards-2026/) — December 18, 2026 · PocketGamer.biz
+18. [GameMaker lays off staff as it changes its business model](https://www.pocketgamer.biz/gamemaker-lays-off-staff-as-it-changes-its-business-model/) — December 18, 2026 · PocketGamer.biz
+19. [Mattel Game Studios East appoints Devin Nambiar as general manager](https://www.pocketgamer.biz/mattel-game-studios-east-appoints-devin-nambiar-as-general-manager/) — December 18, 2026 · PocketGamer.biz
 
 ## 📈 Steam 동시 접속자
-- Counter-Strike 2 — 532,535명
-- Dota 2 — 405,879명
-- PUBG: BATTLEGROUNDS — 202,316명
-- Baldur's Gate 3 — 40,616명
-- Cyberpunk 2077 — 48,445명
+- Counter-Strike 2 — 483,697명
+- Dota 2 — 358,527명
+- PUBG: BATTLEGROUNDS — 251,380명
+- Baldur's Gate 3 — 30,353명
+- Cyberpunk 2077 — 37,672명
