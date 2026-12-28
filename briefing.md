@@ -1,19 +1,19 @@
-# 🎮 게임 산업 브리핑 — 2026-12-25 13:50 KST
+# 🎮 게임 산업 브리핑 — 2026-12-28 13:58 KST
 > 29건 수집 · 검증 통과
 
 ## 📊 소스별 건수
 Naavik: 10건 · PocketGamer.biz: 10건 · SensorTower: 9건
 
 ## 📰 기사 목록
-1. [2026년 한국 직업 및 교육 분야 디지털 광고비 4억 달러 돌파… 《메가스터디》·《대성》, 수험생 확보 경쟁](https://sensortower.com/ko/blog/korea-jobs-education-digital-ad-spend-2026-megastudy-daesung) —  · SensorTower
-2. [《승리의 여신: 니케》, 전 세계 누적 매출 15억 달러 돌파… 한국 오리지널 IP 기반 서브컬처 게임 최초](https://sensortower.com/ko/blog/goddess-of-victory-nikke-1-5-billion-lifetime-revenue) —  · SensorTower
-3. [[리포트 공유] 《2026년 APAC 쇼핑 시즌 전략 가이드》](https://sensortower.com/ko/blog/2026-apac-shopping-season-playbook-KR) —  · SensorTower
-4. [가성비 뷰티 열풍 속 《다이소몰》, 한국 쇼핑 앱 활성 사용자 성장 2위… 앱·웹 사용자 역대 최고치](https://sensortower.com/ko/blog/daiso-mall-ranks-no2-among-shopping-apps-in-korea-by-active-user-growth) —  · SensorTower
-5. [2026년 11월 전 세계 모바일 게임 매출 및 다운로드 순위 TOP 10](https://sensortower.com/ko/blog/top-10-worldwide-mobile-games-by-revenue-and-downloads-in-november-2026-KR) —  · SensorTower
-6. [모바일 게임 제치고 한국 앱 수익 1위에 오른 《챗GPT》… 구독 넘어 광고로 수익화 확대, 《트립닷컴》 광고비의 20% 차지](https://sensortower.com/ko/blog/chatgpt-surpasses-mobile-games-to-top-korea-app-revenue-rankings) —  · SensorTower
-7. [[리포트 공유] 《2026년 가전·전자제품 시장 인사이트》](https://sensortower.com/ko/blog/state-of-consumer-electronics-2026-report-korea) —  · SensorTower
-8. [리워드 앱의 가파른 성장세… 《프리캐시》·《칩스》·《캐시모어》, 한국 쇼핑 앱 다운로드 성장 TOP 5 진입](https://sensortower.com/ko/blog/reward-apps-see-surging-growth) —  · SensorTower
-9. [《도깨비의세계》, 올해 신규 MMORPG 중 다운로드 1위… 출시 30일 매출 3천만 달러 돌파](https://sensortower.com/ko/blog/the-world-of-goblins-leads-2026-new-mmorpgs-in-downloads) —  · SensorTower
+1. [[리포트 공유] 《시즌별 성수기 공략 전략: 2026년 글로벌 모바일 게임 시즌 이벤트 운영 분석》](https://sensortower.com/ko/blog/mobile-games-holiday-season-growth-2026-KR) —  · SensorTower
+2. [2026년 한국 직업 및 교육 분야 디지털 광고비 4억 달러 돌파… 《메가스터디》·《대성》, 수험생 확보 경쟁](https://sensortower.com/ko/blog/korea-jobs-education-digital-ad-spend-2026-megastudy-daesung) —  · SensorTower
+3. [《승리의 여신: 니케》, 전 세계 누적 매출 15억 달러 돌파… 한국 오리지널 IP 기반 서브컬처 게임 최초](https://sensortower.com/ko/blog/goddess-of-victory-nikke-1-5-billion-lifetime-revenue) —  · SensorTower
+4. [[리포트 공유] 《2026년 APAC 쇼핑 시즌 전략 가이드》](https://sensortower.com/ko/blog/2026-apac-shopping-season-playbook-KR) —  · SensorTower
+5. [가성비 뷰티 열풍 속 《다이소몰》, 한국 쇼핑 앱 활성 사용자 성장 2위… 앱·웹 사용자 역대 최고치](https://sensortower.com/ko/blog/daiso-mall-ranks-no2-among-shopping-apps-in-korea-by-active-user-growth) —  · SensorTower
+6. [2026년 11월 전 세계 모바일 게임 매출 및 다운로드 순위 TOP 10](https://sensortower.com/ko/blog/top-10-worldwide-mobile-games-by-revenue-and-downloads-in-november-2026-KR) —  · SensorTower
+7. [모바일 게임 제치고 한국 앱 수익 1위에 오른 《챗GPT》… 구독 넘어 광고로 수익화 확대, 《트립닷컴》 광고비의 20% 차지](https://sensortower.com/ko/blog/chatgpt-surpasses-mobile-games-to-top-korea-app-revenue-rankings) —  · SensorTower
+8. [[리포트 공유] 《2026년 가전·전자제품 시장 인사이트》](https://sensortower.com/ko/blog/state-of-consumer-electronics-2026-report-korea) —  · SensorTower
+9. [리워드 앱의 가파른 성장세… 《프리캐시》·《칩스》·《캐시모어》, 한국 쇼핑 앱 다운로드 성장 TOP 5 진입](https://sensortower.com/ko/blog/reward-apps-see-surging-growth) —  · SensorTower
 10. [2026: A Year of Contradictions](https://naavik.co/weekly-digest/2026-a-year-of-contradictions/) — Dec 20, 2026 · Naavik
 11. [GTA VI and Take-Two’s Post-Launch Future](https://naavik.co/weekly-digest/gta-vi-and-take-twos-post-launch-future/) — Dec 06, 2026 · Naavik
 12. [China’s Creature Collector Push](https://naavik.co/weekly-digest/chinas-creature-collector-push/) — Nov 29, 2026 · Naavik
@@ -36,8 +36,8 @@ Naavik: 10건 · PocketGamer.biz: 10건 · SensorTower: 9건
 29. [Italy investigates Microsoft over Xbox Game Pass cloud gaming limits](https://www.pocketgamer.biz/italy-investigates-microsoft-over-xbox-game-pass-cloud-gaming-limits/) — December 22, 2026 · PocketGamer.biz
 
 ## 📈 Steam 동시 접속자
-- Counter-Strike 2 — 488,318명
-- Dota 2 — 359,674명
-- PUBG: BATTLEGROUNDS — 239,931명
-- Baldur's Gate 3 — 30,861명
-- Cyberpunk 2077 — 37,656명
+- Counter-Strike 2 — 512,930명
+- Dota 2 — 400,068명
+- PUBG: BATTLEGROUNDS — 233,174명
+- Baldur's Gate 3 — 43,013명
+- Cyberpunk 2077 — 42,514명
