@@ -1,4 +1,4 @@
-# 🎮 게임 산업 브리핑 — 2026-12-28 13:58 KST
+# 🎮 게임 산업 브리핑 — 2026-12-29 15:04 KST
 > 29건 수집 · 검증 통과
 
 ## 📊 소스별 건수
@@ -24,20 +24,20 @@ Naavik: 10건 · PocketGamer.biz: 10건 · SensorTower: 9건
 17. [Skydance Has Everything It Needs Except Focus](https://naavik.co/weekly-digest/skydance-has-everything-it-needs-except-focus/) — Oct 25, 2026 · Naavik
 18. [Meta’s Role in Gaming Today: Muse, VR, and UA](https://naavik.co/weekly-digest/metas-role-in-gaming-today-muse-vr-and-ua/) — Oct 18, 2026 · Naavik
 19. [CD Projekt’s Best Days May Be Ahead](https://naavik.co/weekly-digest/cd-projekts-best-days-may-be-ahead/) — Oct 11, 2026 · Naavik
-20. [Roblox agrees to pay Texas $75m to settle child safety lawsuit](https://www.pocketgamer.biz/roblox-agrees-to-pay-texas-75m-to-settle-child-safety-lawsuit/) — December 24, 2026 · PocketGamer.biz
-21. [Tencent to shut down League of Legends Esports Manager](https://www.pocketgamer.biz/tencent-to-shut-down-league-of-legends-esports-manager/) — December 23, 2026 · PocketGamer.biz
-22. [The Angry Birds Movie 3 lands in cinemas this week](https://www.pocketgamer.biz/the-angry-birds-movie-3-lands-in-cinemas-this-week/) — December 23, 2026 · PocketGamer.biz
-23. [Roblox CEO David Baszucki hits back at FTC lawsuit](https://www.pocketgamer.biz/roblox-ceo-david-baszucki-hits-back-at-ftc-lawsuit/) — December 23, 2026 · PocketGamer.biz
-24. [Devolver Digital partners with Entity to bring games to web browsers](https://www.pocketgamer.biz/devolver-digital-partners-with-entity-to-bring-games-to-web-browsers/) — December 23, 2026 · PocketGamer.biz
-25. [Dardo Studios acquires game art community Polycount](https://www.pocketgamer.biz/dardo-studios-acquires-game-art-community-polycount/) — December 23, 2026 · PocketGamer.biz
-26. [The Legend of Zelda movie gets its first official trailer](https://www.pocketgamer.biz/the-legend-of-zelda-movie-gets-its-first-official-trailer/) — December 22, 2026 · PocketGamer.biz
-27. [OpenAI touts game-making tools as it opens access to Voyager programme for select studios](https://www.pocketgamer.biz/openai-touts-game-making-tools-as-it-opens-access-to-voyager-programme-for-select-studios/) — December 22, 2026 · PocketGamer.biz
-28. [FTC sues Roblox over alleged deception about child safety](https://www.pocketgamer.biz/ftc-sues-roblox-over-alleged-deception-about-child-safety/) — December 22, 2026 · PocketGamer.biz
-29. [Italy investigates Microsoft over Xbox Game Pass cloud gaming limits](https://www.pocketgamer.biz/italy-investigates-microsoft-over-xbox-game-pass-cloud-gaming-limits/) — December 22, 2026 · PocketGamer.biz
+20. [Gangstar Mirage City to shut down in February 2027](https://www.pocketgamer.biz/gangstar-mirage-city-to-shut-down-in-february-2027/) — December 24, 2026 · PocketGamer.biz
+21. [Roblox agrees to pay Texas $75m to settle child safety lawsuit](https://www.pocketgamer.biz/roblox-agrees-to-pay-texas-75m-to-settle-child-safety-lawsuit/) — December 24, 2026 · PocketGamer.biz
+22. [Tencent to shut down League of Legends Esports Manager](https://www.pocketgamer.biz/tencent-to-shut-down-league-of-legends-esports-manager/) — December 23, 2026 · PocketGamer.biz
+23. [The Angry Birds Movie 3 lands in cinemas this week](https://www.pocketgamer.biz/the-angry-birds-movie-3-lands-in-cinemas-this-week/) — December 23, 2026 · PocketGamer.biz
+24. [Roblox CEO David Baszucki hits back at FTC lawsuit](https://www.pocketgamer.biz/roblox-ceo-david-baszucki-hits-back-at-ftc-lawsuit/) — December 23, 2026 · PocketGamer.biz
+25. [Devolver Digital partners with Entity to bring games to web browsers](https://www.pocketgamer.biz/devolver-digital-partners-with-entity-to-bring-games-to-web-browsers/) — December 23, 2026 · PocketGamer.biz
+26. [Dardo Studios acquires game art community Polycount](https://www.pocketgamer.biz/dardo-studios-acquires-game-art-community-polycount/) — December 23, 2026 · PocketGamer.biz
+27. [The Legend of Zelda movie gets its first official trailer](https://www.pocketgamer.biz/the-legend-of-zelda-movie-gets-its-first-official-trailer/) — December 22, 2026 · PocketGamer.biz
+28. [OpenAI touts game-making tools as it opens access to Voyager programme for select studios](https://www.pocketgamer.biz/openai-touts-game-making-tools-as-it-opens-access-to-voyager-programme-for-select-studios/) — December 22, 2026 · PocketGamer.biz
+29. [FTC sues Roblox over alleged deception about child safety](https://www.pocketgamer.biz/ftc-sues-roblox-over-alleged-deception-about-child-safety/) — December 22, 2026 · PocketGamer.biz
 
 ## 📈 Steam 동시 접속자
-- Counter-Strike 2 — 512,930명
-- Dota 2 — 400,068명
-- PUBG: BATTLEGROUNDS — 233,174명
-- Baldur's Gate 3 — 43,013명
-- Cyberpunk 2077 — 42,514명
+- Counter-Strike 2 — 515,554명
+- Dota 2 — 369,615명
+- PUBG: BATTLEGROUNDS — 285,143명
+- Baldur's Gate 3 — 36,878명
+- Cyberpunk 2077 — 38,896명
